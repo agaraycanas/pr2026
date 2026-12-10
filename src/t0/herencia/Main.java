@@ -14,7 +14,7 @@ public class Main {
 		Hijo h = new Hijo();
 		h.saludar();
 		h.despedirse();
-		h.algo();
+		h.cantar();
 	}
 
 }
