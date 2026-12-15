@@ -1,21 +1,27 @@
 package t5.b.ej14;
 
 public class Persona {
-	
-	private String nombre;
+	protected String nombre;
+
+	public Persona() {
+		this.nombre = "Anónimo";
+	}
 	
 	public Persona( String  nombre ) {
+		this.nombre = nombre;
 	}
 	
 	public String getNombre() {
-		return "";
+		return this.nombre;
 	}
-
-	public void saludar( Persona persona ) {
-		
+	
+	public void saludar( Persona unaPersona ) {
+		System.out.println("Hola " + unaPersona.nombre + ", soy " + this.nombre );
 	}
 	
 	public void saludar() {
-		
+		System.out.println("Hola, soy " + this.nombre );
 	}
+	
+	
 }
