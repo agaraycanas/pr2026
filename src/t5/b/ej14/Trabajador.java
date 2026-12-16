@@ -4,9 +4,11 @@ public class Trabajador extends Persona {
 	public Trabajador() {
 		super();
 	}
+	
 	public Trabajador(String nombre) {
 		super(nombre);
 	}
+	
 
 	public void saludar() {
 		System.out.println(this.nombre + ", listo para el trabajo");

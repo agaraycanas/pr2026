@@ -4,9 +4,11 @@ public class Informatico extends Trabajador {
 	public Informatico() {
 		super();
 	}
+	
 	public Informatico(String nombre) {
 		super(nombre);
 	}
+	
 
 	public void saludar() {
 		System.out.println(this.nombre + ", listo para programar");	
